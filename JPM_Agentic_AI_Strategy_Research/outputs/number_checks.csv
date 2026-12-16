@@ -1,0 +1,112 @@
+check,value,quoted,context,found
+Best LLM-scored backtest,1.8137160688734255,1.81,LLM-scored family,True
+Best dictionary backtest with the timing error,1.2428406726355985,1.24,dictionary,True
+Best valid dictionary variant,0.8596428280257812,0.86,1.24 to,True
+"LLM family median, original text",1.5212153762800935,1.52,median,True
+"LLM family median, anonymized",0.4445038953371052,0.44,1.52 to,True
+Net development Sharpe ratio,0.7296428280257812,0.73,0.86 to | costs,True
+"Test-set Sharpe ratio, gross",0.5023823659821457,0.50,test set,True
+"Test-set Sharpe ratio, net",0.3723823659821457,0.37,after costs,True
+Test-set t-statistic,1.0047647319642914,1.0,t-statistic of about,True
+True Sharpe ratio of the selected variant,0.44539620003075425,0.45,true Sharpe ratio of the selected variant,True
+"True Sharpe ratio range in F1, low",0.4098178390552561,0.41,range from,True
+"True Sharpe ratio range in F1, high",0.47876617934783916,0.48,range from,True
+"Best backtest ""nearly doubles"" the truth (ratio 1.8 to 2.0)",1.93,,condition,True
+"LLM family ""about four times"" its true Sharpe ratio (3.5 to 4.5)",4.058,,condition,True
+LLM true Sharpe ratio,0.4469274298895709,0.45,four times,True
+Anonymized Sharpe ratio of the best LLM variant (research log),0.7709748367169766,0.77,anonymized SR,True
+Best LLM variant on the test set,1.7816224996163652,1.78,test set,True
+Median of the strongest dictionary family,0.48547740960704167,0.49,strongest dictionary family,True
+t-statistic of the best variant,3.3293823566304974,3.3,t-statistic of,True
+Clusters at correlation 0.5,8,8,clusters,True
+Timing error inflates by more than 40%,0.446,,condition,True
+"""Most"" valid trials lie between 0 and 0.5",0.829,,condition,True
+"Research log T-0019 (F2, 42 days, signal weight, ex-micro-caps)",0.49476667421298504,0.49,T-0019,True
+"Research log T-0088 (F5, 5 days, signal weight, all stocks)",0.4511322267177159,0.45,T-0088,True
+"Research log T-0204 (F8, 10 days, value weight, all stocks)",0.15848961937925193,0.16,T-0204,True
+"Selected variant is F1, 63 days, equal weight, ex-micro-caps","{'family': 1, 'hold_days': 63, 'weighting': 'equal weight', 'universe': 'ex-micro-caps'}",,condition,True
+Exhibit 7: best of 10,0.39524775170635157,0.40,10 independent trials,True
+Exhibit 7: best of 200,0.7163410677061447,0.72,200 trials,True
+"Exhibit 7: best of 1,000",0.8480625752239407,0.85,"1,000 trials",True
+Equation 3 within 0.015 of the simulation (N >= 2),0.013,,condition,True
+Test-set averages within 0.03 of zero,0.0202,,condition,True
+Test-set standard errors about 0.01,"(0.008, 0.0132)",,condition,True
+"Searches: 4,000 for N <= 200 and 1,500 above","[4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 1500, 1500]",,condition,True
+Monthly Sharpe ratio of the best variant,0.248157509083808,0.248,monthly Sharpe ratio of,True
+Skewness,0.10071101477947605,0.10,skewness,True
+Kurtosis,3.5185114289983015,3.52,kurtosis,True
+Dispersion across trials (monthly),0.05439346610825135,0.054,dispersion,True
+Single-trial dispersion (monthly),0.07474350927519359,0.075,179,True
+Dispersion across clusters (monthly),0.05243239962114634,0.052,cluster,True
+Rule in the plan: hurdle,0.27622070720407715,0.28,hurdle,True
+Rule in the plan: DSR,0.9873872023865657,0.99,deflated Sharpe ratio,True
+All 272 entries: hurdle,0.5397512103951027,0.54,272,True
+All 272 entries: DSR,0.8901003737479806,0.89,272,True
+"Within-family correlation, lowest",0.6792583539449357,0.68,correlations between,True
+"Within-family correlation, highest",0.7896929378778251,0.79,correlations between,True
+Clusters + 1 at correlation 0.3,6.0,6,gives,True
+Clusters + 1 at correlation 0.6,10.0,10,gives,True
+Clusters + 1 at correlation 0.7,27.0,27,gives,True
+Clusters + 1 at correlation 0.8,187.0,187,gives,True
+Li and Ji effective trials,69.99999999999999,70,Li and Ji,True
+Nyholt effective trials,215.29197631566208,215,Nyholt,True
+Silhouette cut gives the same 8 clusters,"K = 8, silhouette 0.377",,condition,True
+Null expected maximum by resampling (240 trials),0.5719587638540631,0.57,luck alone,True
+Resampling count,40.90820389273883,41,about,True
+DSR at the resampling count (single-trial dispersion),0.8673888100087708,0.87,resampling,True
+"Reality check p-value, 260 trials",0.0473,0.047,p-value,True
+"Reality check share of searches, 260 trials",4.73,4.7%,resampled searches,True
+"Reality check p-value, 240 trials",0.0513,0.051,240 valid trials,True
+"Break-even count, cross-sectional dispersion",51.35186143212432,51,about,True
+"Break-even count, single-trial dispersion",11.979262857910044,12,12,True
+Exhibit 9 row: No correction,1 0.00 1.00 0.00 1.00,,condition,True
+Exhibit 9 row: join at correlation 0.5,9 0.29 0.99 0.39 0.96,,condition,True
+Exhibit 9 row: Resampling (same expected,41 0.41 0.96 0.57 0.87,,condition,True
+Exhibit 9 row: All entries in the research log,272 0.54 0.89 0.74 0.67,,condition,True
+Exhibit 9 row: All valid trials,240 0.53 0.90 0.73 0.69,,condition,True
+Projects with a real signal,773,773,contain a real signal,True
+Rule A real signals found (%),71.53945666235447,72%,real signals,True
+Rule A false adoptions per 100,42.63333333333333,43,per 100 projects,True
+Rule A true adoptions per 100,18.433333333333334,18,real ones,True
+Rule A share false (%),69.81441048034934,70%,no value,True
+Rule A live SR,0.12974133125881085,0.13,live Sharpe ratio,True
+Rule C cut in false adoptions (%),90.0,90%,cuts false adoptions,True
+Rule C false adoptions per 100,4.066666666666666,4,per 100 projects,True
+Rule C live SR,0.2070558652085973,0.21,live Sharpe ratio,True
+Rule C finds about one real signal in five,0.206,,condition,True
+Rule D finds more real signals than C (%),70.0,70%,more real signals,True
+Rule D live SR,0.2423494576052237,0.24,live Sharpe ratio,True
+Standard error of Rule A false share,0.010725304571453848,0.011,standard errors,True
+Standard error of Rule B false share,0.011296620248447192,0.011,standard errors,True
+Standard error of Rule C false share,0.02956779902695711,0.030,standard errors,True
+Standard error of Rule D false share,0.022806465084413835,0.023,standard errors,True
+Rule B false adoptions per 100,38.63333333333333,39,per 100 projects,True
+Rule D false adoptions per 100,6.6,7,per 100 projects,True
+Rule D finds half as many real signals as Rule B,0.502,,condition,True
+Rules C and D at least 60% fewer false adoptions per project,0.388,,condition,True
+Rule D finds more real signals than Rule C in every scenario,,,condition,True
+Share of adoptions false never below 23%,0.231,,condition,True
+PI = 10%: about two-thirds false under C and D,"(0.654, 0.658)",,condition,True
+PI = 50%: about one in four false under C and D,"(0.231, 0.242)",,condition,True
+"Weak signals: Rule C finds fewer than one in ten, most adoptions false","(0.094, 0.639)",,condition,True
+Rule C false adoptions per 100 by family size,2.3,2.3,variants,True
+Rule C false adoptions per 100 by family size,4.066666666666666,4.1,variants,True
+Rule C false adoptions per 100 by family size,6.566666666666666,6.6,variants,True
+"Rule C false adoptions per 100, correlation across families 0.30",10.5,10.5,across families,True
+"Rule C false adoptions per 100, correlation within families 0.90",1.4666666666666666,1.5,near copies,True
+Clusters counted at correlation 0.50 within families,32.349666666666664,32,about,True
+"Exhibit 15 standard errors at most 0.03 (A, B) and 0.04 (C, D)","(0.0262, 0.0428)",,condition,True
+Exhibit 15 row: Base case,0.70 0.68 0.43 0.42 0.72 0.70 0.21 0.35,,condition,True
+Exhibit 15 row: Real signal in 10% of projects,0.87 0.86 0.65 0.66 0.71 0.70 0.21 0.38,,condition,True
+Exhibit 15 row: Real signal in 50% of projects,0.49 0.47 0.23 0.24 0.71 0.69 0.22 0.35,,condition,True
+Exhibit 15 row: True Sharpe ratio about 0.30,0.78 0.77 0.64 0.63 0.49 0.46 0.09 0.16,,condition,True
+Exhibit 15 row: True Sharpe ratio about 0.59,0.64 0.62 0.28 0.31 0.88 0.87 0.38 0.56,,condition,True
+Exhibit 15 row: Correlation within families 0.50,0.76 0.71 0.26 0.32 0.73 0.71 0.10 0.18,,condition,True
+Exhibit 15 row: Correlation within families 0.90,0.65 0.67 0.26 0.32 0.66 0.65 0.16 0.28,,condition,True
+Exhibit 15 row: Correlation across families 0.30,0.68 0.66 0.67 0.61 0.60 0.60 0.20 0.29,,condition,True
+Exhibit 15 row: 10 variants per family,0.67 0.66 0.39 0.38 0.66 0.63 0.14 0.26,,condition,True
+Exhibit 15 row: 40 variants per family,0.73 0.71 0.46 0.48 0.73 0.72 0.29 0.40,,condition,True
+Exhibit 15 row: Development sample 10 years,0.75 0.74 0.55 0.57 0.59 0.56 0.14 0.24,,condition,True
+Exhibit 15 row: Development sample 20 years,0.67 0.65 0.36 0.39 0.80 0.78 0.26 0.42,,condition,True
+Exhibit 15 row: Test set 2 years,0.70 0.68 0.43 0.46 0.72 0.70 0.21 0.31,,condition,True
+Exhibit 15 row: Test set 8 years,0.70 0.68 0.43 0.41 0.72 0.70 0.21 0.38,,condition,True
