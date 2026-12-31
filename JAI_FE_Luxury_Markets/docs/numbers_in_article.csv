@@ -1,0 +1,122 @@
+﻿section,as_printed,name_in_results_numbers_csv,exact_value
+Abstract,"$12,230",A,12230.0
+Abstract,76%,p_auction,0.7636697103386714
+Abstract,52%,p_dealer,0.5187233317847396
+Abstract,40%,p50_auction,0.3999024278913159
+Key takeaways,"$12,230",A,12230.0
+Key takeaways,76%,p_auction,0.7636697103386714
+Key takeaways,"$25,600",auction_median,25600.0
+Key takeaways,52%,p_dealer,0.5187233317847396
+Key takeaways,"$30,995",dealer_median,30995.0
+Key takeaways,"$9,510",L,9510.169820275061
+Key takeaways,"$2,943",certain_gain_auction,2943.0801797249405
+Key takeaways,40%,p50_auction,0.3999024278913159
+Introduction,"$13,500",T_now,13500.0
+Introduction,"$25,600",auction_median,25600.0
+Introduction,"$30,995",dealer_median,30995.0
+Introduction,"$12,230",A,12230.0
+Introduction,"$9,510",L,9510.169820275061
+Introduction,"$12,453",S_auction,12453.250000000002
+Introduction,"$18,334",S_dealer,18333.800000000003
+Introduction,76%,p_auction,0.7636697103386714
+Introduction,52%,p_dealer,0.5187233317847396
+Introduction,40%,p50_auction,0.3999024278913159
+Introduction,"$2,943",certain_gain_auction,2943.0801797249405
+What the Bag Costs on the Resale Market,15,auction_all_n,15.0
+What the Bag Costs on the Resale Market,"$25,600",auction_median,25600.0
+What the Bag Costs on the Resale Market,1.90,auction_multiple,1.8962962962962964
+What the Bag Costs on the Resale Market,"$24,130",auction_all_median,24130.0
+What the Bag Costs on the Resale Market,17,dealer_n,17.0
+What the Bag Costs on the Resale Market,"$30,995",dealer_median,30995.0
+What the Bag Costs on the Resale Market,10,dealer_used_n,10.0
+What the Bag Costs on the Resale Market,"$25,558",dealer_used_median,25557.5
+What the Bag Costs on the Resale Market,"$32,500",bagu_new,32500.0
+What the Bag Costs on the Resale Market,"$32,000",asks_median,32000.0
+What the Bag Costs on the Resale Market,3%,dealer_vs_ask,-0.03140624999999997
+What the Bag Costs on the Resale Market,8%,match_black,-0.08158403793057922
+What the Bag Costs on the Resale Market,23%,match_rose,-0.2269448376825739
+What the Bag Costs on the Resale Market,"$22,950",bernstein_price,22950.0
+What the Bag Costs on the Resale Market,"$5,395",venue_gap,5395.0
+What the Other Goods Return,63%,shawl22_gross,0.63
+What the Other Goods Return,50%,shawl22_hammer,0.5
+What the Other Goods Return,45%,shawl22_net,0.45
+What the Other Goods Return,70%,seller_share,0.703125
+What the Other Goods Return,54%,shawl_dealer_gross,0.5365079365079365
+What the Other Goods Return,49%,scarf_dealer_gross,0.49242424242424243
+What the Other Goods Return,38%,shawl_dealer_net,0.37723214285714285
+What the Other Goods Return,35%,scarf_dealer_net,0.34623579545454547
+What the Other Goods Return,56%,scarf_auction_net,0.5625000000000001
+What the Other Goods Return,42%,enamel_dealer_net,0.42100694444444453
+What the Other Goods Return,53%,enamel_auction_net,0.5327868852459017
+What the Other Goods Return,32%,leather_dealer_net,0.3196022727272727
+What the Other Goods Return,36%,bracelet_net_weighted,0.36316872427983543
+What the Other Goods Return,"$12,230",A,12230.0
+What the Other Goods Return,"$1,100.70",basket_tax,1100.7
+What the Other Goods Return,"$4,793.50",basket_resale,4793.5
+What the Other Goods Return,39%,rho_basket,0.3919460343417825
+What the Other Goods Return,"$9,510",L,9510.169820275061
+The Break-Even Probability,6.3%,retail_increase_2026,0.06299212598425208
+The Break-Even Probability,"$14,175",T_h,14175.0
+The Break-Even Probability,"$12,453",S_auction,12453.250000000002
+The Break-Even Probability,"$9,510",L,9510.169820275061
+The Break-Even Probability,76%,p_auction,0.7636697103386714
+The Break-Even Probability,"$18,334",S_dealer,18333.800000000003
+The Break-Even Probability,52%,p_dealer,0.5187233317847396
+The Break-Even Probability,"$2,943",certain_gain_auction,2943.0801797249405
+The Break-Even Probability,"$8,824",certain_gain_dealer,8823.630179724942
+The Break-Even Probability,"$22,900",M_100,22899.92644061932
+The Break-Even Probability,1.70,M_100_multiple,1.6962908474532832
+The Break-Even Probability,99%,p_bernstein,0.9942936114665892
+The Break-Even Probability,42%,p_bernstein_2022,0.41696183706663426
+The Break-Even Probability,84%,pnow_auction,0.8363666014601718
+The Break-Even Probability,56%,pnow_dealer,0.5555196169787163
+Consumption Value,76%,p_auction,0.7636697103386714
+Consumption Value,58%,p25_auction,0.5817860691149936
+Consumption Value,40%,p50_auction,0.3999024278913159
+Consumption Value,22%,p75_auction,0.21801878666763816
+Consumption Value,52%,p_dealer,0.5187233317847396
+Consumption Value,40%,p25_dealer,0.3951787062805471
+Consumption Value,27%,p50_dealer,0.2716340807763546
+Consumption Value,15%,p75_dealer,0.14808945527216208
+Consumption Value,52%,p_third_auction,0.5211581887071012
+Consumption Value,36%,kstar50_auction,0.3624153724941299
+Consumption Value,4%,kstar50_dealer,0.03788779096688477
+Consumption Value,71%,kstar25_auction,0.7060416578461943
+Consumption Value,54%,kstar25_dealer,0.5437778670825718
+Sensitivity and Risk Aversion,76%,p_auction,0.7636697103386714
+Sensitivity and Risk Aversion,98%,sens_price_lo_auction,0.9841992600811418
+Sensitivity and Risk Aversion,62%,sens_price_hi_auction,0.623877471620974
+Sensitivity and Risk Aversion,63%,sens_basket_lo_auction,0.6310121404519007
+Sensitivity and Risk Aversion,94%,sens_tax_boutique_auction,0.9370317826711395
+Sensitivity and Risk Aversion,78.6%,sens_R_50_auction,0.7856329720934875
+Sensitivity and Risk Aversion,51.9%,p_dealer,0.5187233317847396
+Sensitivity and Risk Aversion,56.4%,sens_R_50_dealer,0.5642616286074035
+How Much to Spend,5.5,next_scarf_auction,0.05482594729488654
+How Much to Spend,6.3,next_bracelet_auction,0.06285597961576662
+How Much to Spend,3.7,next_scarf_dealer,0.03724057359358375
+How Much to Spend,4.3,next_bracelet_dealer,0.042694980208688095
+How Much to Spend,"$7,798",Amax_auction_p50_k0,7797.65999439679
+How Much to Spend,"$16,203",Amax_auction_p100_k0,16202.758934108286
+How Much to Spend,"$13,500",T_now,13500.0
+How Much to Spend,84%,p_one_bag_auction,0.8392190887046799
+How Much to Spend,57%,p_one_bag_dealer,0.5700403144144451
+Reselling the Bag,"$24,961",all_in,24960.919820275063
+Reselling the Bag,"$35,500",exit_price,35499.97485550231
+Reselling the Bag,"$18,000",exit_net,18000.0
+Reselling the Bag,"$6,961",exit_pnl,-6960.919820275063
+Reselling the Bag,"$2,099",exit_pnl_consumed,2099.249999999998
+Underwriting in Practice,"$12,453",S_auction,12453.250000000002
+Underwriting in Practice,"$7,359",ex_L,7359.471951602416
+Underwriting in Practice,59%,ex_p,0.5909679763597788
+Underwriting in Practice,65.4%,ex_p_next,0.6538239559755454
+Underwriting in Practice,$735,ex_gain,735.140548397585
+Underwriting in Practice,76%,p_auction,0.7636697103386714
+Limitations,"$21,491",ci_auction_lo,21490.933512424446
+Limitations,"$28,160",ci_auction_hi,28160.0
+Limitations,62%,ci_auction_p_lo,0.6238774716209741
+Limitations,15,auction_all_n,15.0
+Limitations,thirteen,hidden_n,13.0
+Limitations,70%,seller_share,0.703125
+Conclusion,"$12,230",A,12230.0
+Conclusion,76%,p_auction,0.7636697103386714
+Conclusion,52%,p_dealer,0.5187233317847396

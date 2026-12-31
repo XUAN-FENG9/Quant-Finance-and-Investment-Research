@@ -1,0 +1,14 @@
+﻿id,group,city,closing_date,lot,color_hardware,production_year,estimate,currency,price_incl_premium_local,units_per_usd,url
+X01,Recent (2024-26 production),New York,2025-06-18,n/r,"Vert Foncé, gold",2024,not read,USD,,1.0,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories-2/vert-fonce-togo-birkin-25-gold-hardware-2024
+X02,Recent (2024-26 production),Zurich,2025-05-16,6,"Craie, gold",2024,"CHF 12,000-15,000",CHF,,0.8396,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories-zh2530/craie-togo-birkin-25-gold-hardware-2024
+X03,Recent (2024-26 production),Paris,2025-10-03,629,"Black, gold",2024,"EUR 12,000-15,000",EUR,,0.8513,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories-pf2581/black-togo-birkin-25-gold-hardware-2024
+X04,Recent (2024-26 production),London,2025-10-30,59,"Vert Foncé, gold",2024,"GBP 10,000-12,000",GBP,,0.7606,https://www.sothebys.com/en/buy/auction/2025/handbags-fashion-l25714/vert-fonce-togo-birkin-25-gold-hardware-2024
+X05,Recent (2024-26 production),Paris,2026-04-01,372,"Plomb, gold",2026,"EUR 12,000-18,000",EUR,,0.861,https://www.sothebys.com/en/buy/auction/2026/handbags-accessories-pf2625/plomb-togo-birkin-25-gold-hardware-2026
+X06,Recent (2024-26 production),not shown (USD assumed),2026,23,"Bleu Tie, palladium",2025,not shown,USD,,1.0,https://www.sothebys.com/en/buy/auction/2026/handbags-accessories?locale=en&lotFilter=AllLots
+X07,Recent (2024-26 production),Hong Kong,2026-09-24,536,"Béton, gold",2025,"HKD 100,000-160,000",HKD,,7.8423,https://www.sothebys.com/en/buy/auction/2026/handbags-and-accessories-2/beton-togo-birkin-25-gold-hardware-2025
+X08,Other,New York,2025-03-06,84,"Tosca, palladium",2018,"USD 14,000-20,000",USD,,1.0,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories/tosca-togo-birkin-25-palladium-hardware-2018
+X09,Other,New York,2025-06-18,30,"Gold, palladium",2009,"USD 13,000-20,000",USD,,1.0,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories-2/gold-togo-birkin-25-palladium-hardware-2009
+X10,Other,New York,2025-06-18,137,"Black, rose gold",2021,"USD 15,000-22,000",USD,,1.0,https://www.sothebys.com/en/buy/auction/2025/handbags-accessories-2/black-togo-birkin-25-rose-gold-hardware-2021
+X11,Other,Hong Kong,2025-09-23,9618,"Étoupe, gold",2018,"HKD 90,000-180,000",HKD,,7.7766,https://www.sothebys.com/en/buy/auction/2025/handbags-and-accessories/etoupe-togo-birkin-25-gold-hardware-2018
+X12,Other,New York,2025-09-26,3,"Gold, palladium",2021,"USD 15,000-20,000",USD,,1.0,https://www.sothebys.com/en/buy/auction/2025/the-open-house-auction/gold-togo-birkin-25-palladium-hardware-2021
+X13,Other,not shown (USD assumed),2026,36,"Rouge Grenat, palladium",2008,not shown,USD,,1.0,https://www.sothebys.com/en/buy/auction/2026/handbags-accessories?locale=en&lotFilter=AllLots

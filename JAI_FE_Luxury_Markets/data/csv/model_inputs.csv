@@ -1,0 +1,16 @@
+﻿key,value,unit,meaning,basis,source_id
+T_now,13500.0,USD,"Boutique price of the bag today, before tax",Published 2026 U.S. price,S04
+T_growth,0.05,fraction,Boutique price increase expected before the decision date,"Hermès said on October 22, 2026 that the 2027 increase would probably be slightly below that of 2026; the 2026 U.S. increase on this bag was 6.3%. Enter the actual price in T_actual once it is published",S26
+T_actual,,USD,Actual U.S. boutique price once the January 2027 list is out,"Leave blank until published. When filled, it replaces the forecast",
+tau,0.09,fraction,"Sales tax, charged on the basket and on the bag under both routes",Close to New York City's combined rate of 8.875%,S25
+r,0.08,per year,Opportunity cost of money,Illustrative assumption,
+h,0.5,years,Wait until the decision date,Illustrative assumption,
+W,300.0,USD,Waiting and search cost,Illustrative assumption,
+U,150.0,USD,Other expenses,Illustrative assumption,
+U_early,2000.0,USD,Value of six months of earlier use (immediate buyer only),Illustrative assumption,
+rho_scarf,0.45,fraction,"Seller-net recovery, scarves and shawls","2022 Christie's sale: 63% including premium, 45% after premium and commission; other evidence brackets it (sheet Recovery)",S19
+rho_bracelet,0.35,fraction,"Seller-net recovery, bracelets","Net resale evidence of 32% (leather) to 53% (enamel, regional auctions); no evidence for the cuff (sheet Recovery)",S16
+kappa,0.0,fraction,Share of the basket the buyer would have bought anyway,Zero in the base case; varied in the article,
+premium,0.28,fraction,"Buyer's premium, lower tier, late 2026","Sotheby's from February 13, 2026; Christie's from September 1, 2026",S24
+commission,0.1,fraction,Seller's commission on the hammer price,"Sotheby's standard terms; $500 minimum on lots with a low estimate of $5,000 or less",S23
+R,50000.0,USD,Risk tolerance (constant absolute risk aversion),Illustrative assumption,
