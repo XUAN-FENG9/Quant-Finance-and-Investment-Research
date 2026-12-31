@@ -1,0 +1,171 @@
+﻿section,as_printed,name_in_results_numbers_csv,exact_value
+Abstract,"$12,230",A,12230.0
+Abstract,76%,p_auction,0.7636697103386714
+Abstract,52%,p_dealer,0.5187233317847396
+Abstract,40%,p50_auction,0.3999024278913159
+Key takeaways,"$12,230",A,12230.0
+Key takeaways,76%,p_auction,0.7636697103386714
+Key takeaways,"$25,600",auction_median,25600.0
+Key takeaways,52%,p_dealer,0.5187233317847396
+Key takeaways,"$30,995",dealer_median,30995.0
+Key takeaways,"$9,510",L,9510.169820275061
+Key takeaways,"$2,943",certain_gain_auction,2943.0801797249405
+Key takeaways,40%,p50_auction,0.3999024278913159
+Introduction,"$13,500",T_now,13500.0
+Introduction,"$25,600",auction_median,25600.0
+Introduction,"$30,995",dealer_median,30995.0
+Introduction,"$12,230",A,12230.0
+Introduction,"$9,510",L,9510.169820275061
+Introduction,"$12,453",S_auction,12453.250000000002
+Introduction,"$18,334",S_dealer,18333.800000000003
+Introduction,76%,p_auction,0.7636697103386714
+Introduction,52%,p_dealer,0.5187233317847396
+Introduction,40%,p50_auction,0.3999024278913159
+Introduction,"$2,943",certain_gain_auction,2943.0801797249405
+Introduction,$260,menu_scarf_low,260.0
+Introduction,"$3,050",menu_bracelet_high,3050.0
+What Public Prices Can and Cannot Tell an Investor,15,auction_all_n,15.0
+What Public Prices Can and Cannot Tell an Investor,"$25,600",auction_median,25600.0
+What Public Prices Can and Cannot Tell an Investor,1.90,auction_multiple,1.8962962962962964
+What Public Prices Can and Cannot Tell an Investor,"$24,130",auction_all_median,24130.0
+What Public Prices Can and Cannot Tell an Investor,17,dealer_n,17.0
+What Public Prices Can and Cannot Tell an Investor,"$30,995",dealer_median,30995.0
+What Public Prices Can and Cannot Tell an Investor,10,dealer_used_n,10.0
+What Public Prices Can and Cannot Tell an Investor,"$25,558",dealer_used_median,25557.5
+What Public Prices Can and Cannot Tell an Investor,"$32,500",bagu_new,32500.0
+What Public Prices Can and Cannot Tell an Investor,"$27,800",asks_low,27800.0
+What Public Prices Can and Cannot Tell an Investor,"$34,500",asks_high,34500.0
+What Public Prices Can and Cannot Tell an Investor,"$32,000",asks_median,32000.0
+What Public Prices Can and Cannot Tell an Investor,8%,match_black,-0.08158403793057922
+What Public Prices Can and Cannot Tell an Investor,23%,match_rose,-0.2269448376825739
+What Public Prices Can and Cannot Tell an Investor,"$22,950",bernstein_price,22950.0
+What Public Prices Can and Cannot Tell an Investor,"$5,395",venue_gap,5395.0
+Prior Spending Is a Portfolio of Different Recovery Risks,63%,shawl22_gross,0.63
+Prior Spending Is a Portfolio of Different Recovery Risks,50%,shawl22_hammer,0.5
+Prior Spending Is a Portfolio of Different Recovery Risks,45%,shawl22_net,0.45
+Prior Spending Is a Portfolio of Different Recovery Risks,70%,seller_share,0.703125
+Prior Spending Is a Portfolio of Different Recovery Risks,54%,shawl_dealer_gross,0.5365079365079365
+Prior Spending Is a Portfolio of Different Recovery Risks,49%,scarf_dealer_gross,0.49242424242424243
+Prior Spending Is a Portfolio of Different Recovery Risks,38%,shawl_dealer_net,0.37723214285714285
+Prior Spending Is a Portfolio of Different Recovery Risks,35%,scarf_dealer_net,0.34623579545454547
+Prior Spending Is a Portfolio of Different Recovery Risks,56%,scarf_auction_net,0.5625000000000001
+Prior Spending Is a Portfolio of Different Recovery Risks,53%,enamel_auction_net,0.5327868852459017
+Prior Spending Is a Portfolio of Different Recovery Risks,42%,enamel_dealer_net,0.42100694444444453
+Prior Spending Is a Portfolio of Different Recovery Risks,32%,leather_dealer_net,0.3196022727272727
+Prior Spending Is a Portfolio of Different Recovery Risks,36%,bracelet_net_weighted,0.36316872427983543
+Prior Spending Is a Portfolio of Different Recovery Risks,13,menu_scarf_n,13
+Prior Spending Is a Portfolio of Different Recovery Risks,$260,menu_scarf_low,260.0
+Prior Spending Is a Portfolio of Different Recovery Risks,"$1,575",menu_scarf_high,1575.0
+Prior Spending Is a Portfolio of Different Recovery Risks,$660,menu_scarf_median,660.0
+Prior Spending Is a Portfolio of Different Recovery Risks,16,menu_bracelet_n,16
+Prior Spending Is a Portfolio of Different Recovery Risks,$400,menu_bracelet_low,400.0
+Prior Spending Is a Portfolio of Different Recovery Risks,"$3,050",menu_bracelet_high,3050.0
+Prior Spending Is a Portfolio of Different Recovery Risks,$870,menu_bracelet_median,870.0
+Prior Spending Is a Portfolio of Different Recovery Risks,"$12,230",A,12230.0
+Prior Spending Is a Portfolio of Different Recovery Risks,58%,bracelet_share,0.580539656582175
+Prior Spending Is a Portfolio of Different Recovery Risks,$710,over_net,710.0
+Prior Spending Is a Portfolio of Different Recovery Risks,"$2,911",over_gross,2911.3999999999996
+Prior Spending Is a Portfolio of Different Recovery Risks,"$1,100.70",basket_tax,1100.7
+Prior Spending Is a Portfolio of Different Recovery Risks,"$4,793.50",basket_resale,4793.5
+Prior Spending Is a Portfolio of Different Recovery Risks,39%,rho_basket,0.3919460343417825
+Prior Spending Is a Portfolio of Different Recovery Risks,"$9,510",L,9510.169820275061
+Two Acquisition Clocks and the Executable Market Price,3%,dealer_vs_ask,-0.03140624999999997
+Two Acquisition Clocks and the Executable Market Price,20%,auction_vs_ask,-0.19999999999999996
+Two Acquisition Clocks and the Executable Market Price,6.3%,retail_increase_2026,0.06299212598425208
+Two Acquisition Clocks and the Executable Market Price,"$14,175",T_h,14175.0
+Two Acquisition Clocks and the Executable Market Price,"$12,453",S_auction,12453.250000000002
+Two Acquisition Clocks and the Executable Market Price,"$9,510",L,9510.169820275061
+Two Acquisition Clocks and the Executable Market Price,76%,p_auction,0.7636697103386714
+Two Acquisition Clocks and the Executable Market Price,"$18,334",S_dealer,18333.800000000003
+Two Acquisition Clocks and the Executable Market Price,52%,p_dealer,0.5187233317847396
+Two Acquisition Clocks and the Executable Market Price,"$2,943",certain_gain_auction,2943.0801797249405
+Two Acquisition Clocks and the Executable Market Price,"$8,824",certain_gain_dealer,8823.630179724942
+Two Acquisition Clocks and the Executable Market Price,76%,cap_scarf,0.7625
+Two Acquisition Clocks and the Executable Market Price,72%,cap_bracelet,0.7222222222222222
+Two Acquisition Clocks and the Executable Market Price,42%,floor_auction,0.42272234496997035
+Two Acquisition Clocks and the Executable Market Price,29%,floor_dealer,0.2871345298027296
+Two Acquisition Clocks and the Executable Market Price,84%,pnow_auction,0.8363666014601718
+Two Acquisition Clocks and the Executable Market Price,56%,pnow_dealer,0.5555196169787163
+Two Acquisition Clocks and the Executable Market Price,"$1,095",early_use_auction,1094.6874406411746
+The Executable Price Determines the Value of Conditional Access,49%,p_asks,0.48947693916517937
+The Executable Price Determines the Value of Conditional Access,99%,p_bernstein,0.9942936114665892
+The Executable Price Determines the Value of Conditional Access,"$22,900",M_100,22899.92644061932
+The Executable Price Determines the Value of Conditional Access,1.70,M_100_multiple,1.6962908474532832
+The Executable Price Determines the Value of Conditional Access,2.2,leverage_auction,2.2407002188183807
+The Executable Price Determines the Value of Conditional Access,1.8,leverage_dealer,1.8427467300832343
+The Executable Price Determines the Value of Conditional Access,35%,multiple_drop,0.34615384615384615
+The Executable Price Determines the Value of Conditional Access,58%,saving_drop,0.5806451612903225
+The Executable Price Determines the Value of Conditional Access,42%,p_bernstein_2022,0.41696183706663426
+The Executable Price Determines the Value of Conditional Access,76%,p_auction,0.7636697103386714
+The Executable Price Determines the Value of Conditional Access,98%,sens_price_lo_auction,0.9841992600811418
+The Executable Price Determines the Value of Conditional Access,62%,sens_price_hi_auction,0.623877471620974
+Consumption Value Changes the Answer,76%,p_auction,0.7636697103386714
+Consumption Value Changes the Answer,58%,p25_auction,0.5817860691149936
+Consumption Value Changes the Answer,40%,p50_auction,0.3999024278913159
+Consumption Value Changes the Answer,22%,p75_auction,0.21801878666763816
+Consumption Value Changes the Answer,52%,p_third_auction,0.5211581887071012
+Consumption Value Changes the Answer,36%,kstar50_auction,0.3624153724941299
+Consumption Value Changes the Answer,4%,kstar50_dealer,0.03788779096688477
+Consumption Value Changes the Answer,71%,kstar25_auction,0.7060416578461943
+Consumption Value Changes the Answer,54%,kstar25_dealer,0.5437778670825718
+How Much Additional Spending Is Rational?,5.5,next_scarf_auction,0.05482594729488654
+How Much Additional Spending Is Rational?,6.3,next_bracelet_auction,0.06285597961576662
+How Much Additional Spending Is Rational?,3.7,next_scarf_dealer,0.03724057359358375
+How Much Additional Spending Is Rational?,4.3,next_bracelet_dealer,0.042694980208688095
+How Much Additional Spending Is Rational?,"$7,798",Amax_auction_p50_k0,7797.65999439679
+How Much Additional Spending Is Rational?,"$16,203",Amax_auction_p100_k0,16202.758934108286
+How Much Additional Spending Is Rational?,"$13,500",T_now,13500.0
+How Much Additional Spending Is Rational?,84%,p_one_bag_auction,0.8392190887046799
+How Much Additional Spending Is Rational?,57%,p_one_bag_dealer,0.5700403144144451
+How Much Additional Spending Is Rational?,"$8,461",Amax_scarf_only,8460.681072432704
+How Much Additional Spending Is Rational?,"$7,380",Amax_bracelet_only,7379.804712162738
+How Much Additional Spending Is Rational?,4%,p_sunk_auction,0.036135145443960404
+"Financing, Waiting, and Risk Preferences",94%,sens_tax_boutique_auction,0.9370317826711395
+"Financing, Waiting, and Risk Preferences",76%,p_auction,0.7636697103386714
+"Financing, Waiting, and Risk Preferences",2.9,offer_rate_auction,2.885049839852071
+"Financing, Waiting, and Risk Preferences",52%,p_dealer,0.5187233317847396
+"Financing, Waiting, and Risk Preferences",1.5,offer_rate_dealer,1.4626259608844
+"Financing, Waiting, and Risk Preferences",39%,chance_one_a_year,0.3934693402873666
+"Financing, Waiting, and Risk Preferences",78.6%,sens_R_50_auction,0.7856329720934875
+"Financing, Waiting, and Risk Preferences",56.4%,sens_R_50_dealer,0.5642616286074035
+Entry Pricing Is Not an Exit Return,"$24,961",all_in,24960.919820275063
+Entry Pricing Is Not an Exit Return,"$35,500",exit_price,35499.97485550231
+Entry Pricing Is Not an Exit Return,"$18,000",exit_net,18000.0
+Entry Pricing Is Not an Exit Return,"$6,961",exit_pnl,-6960.919820275063
+Entry Pricing Is Not an Exit Return,"$2,099",exit_pnl_consumed,2099.249999999998
+Entry Pricing Is Not an Exit Return,"$27,131",exit_8_k0,27131.434587255502
+Turning Price Evidence into a Professional Underwriting Memo,"$7,359",ex_L,7359.471951602416
+Turning Price Evidence into a Professional Underwriting Memo,59%,ex_p,0.5909679763597788
+Turning Price Evidence into a Professional Underwriting Memo,$735,ex_gain,735.140548397585
+Turning Price Evidence into a Professional Underwriting Memo,"$10,046",ex_limit,10046.076167065416
+Turning Price Evidence into a Professional Underwriting Memo,"$9,080",ex_planned,9080.0
+Turning Price Evidence into a Professional Underwriting Memo,65.4%,ex_p_next,0.6538239559755454
+Turning Price Evidence into a Professional Underwriting Memo,"$12,453",S_auction,12453.250000000002
+Turning Price Evidence into a Professional Underwriting Memo,8.0,points_per_1000_auction,0.0803003232088009
+Turning Price Evidence into a Professional Underwriting Memo,5.5,points_per_1000_dealer,0.054544066151043416
+Turning Price Evidence into a Professional Underwriting Memo,76%,p_auction,0.7636697103386714
+Turning Price Evidence into a Professional Underwriting Memo,"$25,600",auction_median,25600.0
+Turning Price Evidence into a Professional Underwriting Memo,"$30,995",dealer_median,30995.0
+Turning Price Evidence into a Professional Underwriting Memo,"$14,175",T_h,14175.0
+Turning Price Evidence into a Professional Underwriting Memo,"$12,230",A,12230.0
+Turning Price Evidence into a Professional Underwriting Memo,"$3,150",ex_shawls,3150.0
+Turning Price Evidence into a Professional Underwriting Memo,62%,ex_p_averse,0.6208060759004941
+Turning Price Evidence into a Professional Underwriting Memo,5.5,next_scarf_auction,0.05482594729488654
+Turning Price Evidence into a Professional Underwriting Memo,6.3,next_bracelet_auction,0.06285597961576662
+Turning Price Evidence into a Professional Underwriting Memo,"$32,441",ex_exit,32441.204553390107
+Turning Price Evidence into a Professional Underwriting Memo,"$24,562",ex_trigger,24562.398661400726
+Turning Price Evidence into a Professional Underwriting Memo,22%,p75_auction,0.21801878666763816
+Turning Price Evidence into a Professional Underwriting Memo,56%,pnow_dealer,0.5555196169787163
+What This Means for Brand Strategy and Alternative Investments,"$12,453",S_auction,12453.250000000002
+What This Means for Brand Strategy and Alternative Investments,"$9,510",L,9510.169820275061
+What This Means for Brand Strategy and Alternative Investments,"$9,252",basket_same_p,9252.388340911688
+Limitations,"$21,491",ci_auction_lo,21490.933512424446
+Limitations,"$28,160",ci_auction_hi,28160.0
+Limitations,62%,ci_auction_p_lo,0.6238774716209741
+Limitations,15,auction_all_n,15.0
+Limitations,thirteen,hidden_n,13.0
+Limitations,70%,seller_share,0.703125
+Conclusion,"$12,230",A,12230.0
+Conclusion,76%,p_auction,0.7636697103386714
+Conclusion,52%,p_dealer,0.5187233317847396
+Appendix: Offers as a Rate,39%,chance_one_a_year,0.3934693402873666

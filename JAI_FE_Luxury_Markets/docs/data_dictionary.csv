@@ -1,0 +1,155 @@
+﻿file,column,description,filled_rows,rows
+basket.csv,item,Item name on the boutique website,5,5
+basket.csv,category,Type of goods,5,5
+basket.csv,units,Number of units in the basket,5,5
+basket.csv,unit_price_usd,"Boutique price per unit, US dollars before tax",5,5
+basket.csv,retail_id,Record number in hermes_retail_us_2026.csv,5,5
+birkin_asking_prices.csv,id,Record number,7,7
+birkin_asking_prices.csv,captured,Date of capture,7,7
+birkin_asking_prices.csv,venue,Place of the listing,7,7
+birkin_asking_prices.csv,color,Color name used by the seller,7,7
+birkin_asking_prices.csv,hardware,Hardware; n/r = not reported,7,7
+birkin_asking_prices.csv,production_year,Year in which the item was made; blank if not reported,7,7
+birkin_asking_prices.csv,asking_price_usd,"Asking price, US dollars",7,7
+birkin_asking_prices.csv,ships_from,Location from which the item ships,7,7
+birkin_asking_prices.csv,url,Address of the page that shows the record,7,7
+birkin_asking_prices.csv,source_id,Source number in source_register.csv,7,7
+birkin_auction_not_used.csv,house,Auction house,8,8
+birkin_auction_not_used.csv,date,Date of the exchange rate or of the sale,8,8
+birkin_auction_not_used.csv,description,Description used by the seller,8,8
+birkin_auction_not_used.csv,price_reported,Price shown on the page,8,8
+birkin_auction_not_used.csv,reason_not_used,Why the record is not used,8,8
+birkin_auction_not_used.csv,url,Address of the page that shows the record,8,8
+birkin_auction_results_to_add.csv,id,Record number,13,13
+birkin_auction_results_to_add.csv,group,Recent = made in 2024-26; Other = all remaining lots,13,13
+birkin_auction_results_to_add.csv,city,City of the sale,13,13
+birkin_auction_results_to_add.csv,closing_date,Date on which bidding closed (year-month-day),13,13
+birkin_auction_results_to_add.csv,lot,Lot number; n/r = not reported,13,13
+birkin_auction_results_to_add.csv,color_hardware,Color and hardware,13,13
+birkin_auction_results_to_add.csv,production_year,Year in which the item was made; blank if not reported,13,13
+birkin_auction_results_to_add.csv,estimate,Auction house's estimate,13,13
+birkin_auction_results_to_add.csv,currency,Currency of the price,13,13
+birkin_auction_results_to_add.csv,price_incl_premium_local,"Result including premium, in the sale's currency; blank until entered",0,13
+birkin_auction_results_to_add.csv,units_per_usd,Currency units per US dollar,13,13
+birkin_auction_results_to_add.csv,url,Address of the page that shows the record,13,13
+birkin_auction_sales.csv,id,Record number,15,15
+birkin_auction_sales.csv,house,Auction house,15,15
+birkin_auction_sales.csv,city,City of the sale,15,15
+birkin_auction_sales.csv,sale,Name of the sale,15,15
+birkin_auction_sales.csv,sale_no,Sale number given by the house,15,15
+birkin_auction_sales.csv,closing_date,Date on which bidding closed (year-month-day),15,15
+birkin_auction_sales.csv,lot,Lot number; n/r = not reported,15,15
+birkin_auction_sales.csv,color,Color name used by the seller,15,15
+birkin_auction_sales.csv,hardware,Hardware; n/r = not reported,15,15
+birkin_auction_sales.csv,production_year,Year in which the item was made; blank if not reported,14,15
+birkin_auction_sales.csv,group,Recent = made in 2024-26 (base-case sample); Other = all remaining lots,15,15
+birkin_auction_sales.csv,currency,Currency of the price,15,15
+birkin_auction_sales.csv,hammer_reported,"Hammer price, where the page gives the hammer price",3,15
+birkin_auction_sales.csv,price_incl_premium_reported,"Price including buyer's premium, where the page gives that price",12,15
+birkin_auction_sales.csv,buyers_premium,"Buyer's premium in force, as a fraction of the hammer price",15,15
+birkin_auction_sales.csv,price_basis,Which price the page reports,15,15
+birkin_auction_sales.csv,verification,How the price was read and checked,15,15
+birkin_auction_sales.csv,url,Address of the page that shows the record,15,15
+birkin_auction_sales.csv,archive_url,"Results archive from which the price was read, where one was used",12,15
+birkin_auction_sales.csv,source_id,Source number in source_register.csv,15,15
+birkin_dealer_older_listings.csv,id,Record number,7,7
+birkin_dealer_older_listings.csv,item_no,Dealer item number,7,7
+birkin_dealer_older_listings.csv,color,Color name used by the seller,7,7
+birkin_dealer_older_listings.csv,production_year,Year in which the item was made; blank if not reported,7,7
+birkin_dealer_older_listings.csv,condition,Condition grade used by the dealer,7,7
+birkin_dealer_older_listings.csv,price_usd,"Last posted price or boutique price, US dollars before sales tax",7,7
+birkin_dealer_older_listings.csv,status,Sold or In stock at the time of capture,7,7
+birkin_dealer_older_listings.csv,group,"Sold, new; Sold, pre-owned",7,7
+birkin_dealer_older_listings.csv,url,Address of the page that shows the record,7,7
+birkin_dealer_older_listings.csv,source_id,Source number in source_register.csv,7,7
+birkin_dealer_sales.csv,id,Record number,40,40
+birkin_dealer_sales.csv,item_no,Dealer item number,40,40
+birkin_dealer_sales.csv,color,Color name used by the seller,40,40
+birkin_dealer_sales.csv,hardware,Hardware; n/r = not reported,40,40
+birkin_dealer_sales.csv,production_year,Year in which the item was made; blank if not reported,40,40
+birkin_dealer_sales.csv,condition,Condition grade used by the dealer,40,40
+birkin_dealer_sales.csv,price_usd,"Last posted price or boutique price, US dollars before sales tax",40,40
+birkin_dealer_sales.csv,earlier_price_usd,Earlier posted price if the page shows a reduction,1,40
+birkin_dealer_sales.csv,status,Sold or In stock at the time of capture,40,40
+birkin_dealer_sales.csv,page_captured,"Time at which the page was captured (UTC), or date for pages read live",40,40
+birkin_dealer_sales.csv,group,"Sold, new; Sold, pre-owned; In stock (not used)",40,40
+birkin_dealer_sales.csv,url,Address of the page that shows the record,40,40
+birkin_dealer_sales.csv,source_id,Source number in source_register.csv,40,40
+first_submission_not_used.csv,id,Record number,10,10
+first_submission_not_used.csv,house,Auction house,10,10
+first_submission_not_used.csv,date,Date of the exchange rate or of the sale,10,10
+first_submission_not_used.csv,lot,Lot number; n/r = not reported,10,10
+first_submission_not_used.csv,description,Description used by the seller,10,10
+first_submission_not_used.csv,price_incl_premium,Price including buyer's premium,10,10
+first_submission_not_used.csv,currency,Currency of the price,10,10
+first_submission_not_used.csv,reason_not_used,Why the record is not used,10,10
+first_submission_not_used.csv,url,Address of the page that shows the record,10,10
+fx_rates.csv,currency,Currency of the price,4,4
+fx_rates.csv,date,Date of the exchange rate or of the sale,3,4
+fx_rates.csv,units_per_usd,Currency units per US dollar,4,4
+fx_rates.csv,usd_per_unit,US dollars per currency unit,4,4
+fx_rates.csv,note,Remark,4,4
+fx_rates.csv,source_id,Source number in source_register.csv,3,4
+hermes_retail_us_2026.csv,id,Record number,29,29
+hermes_retail_us_2026.csv,captured,Date of capture,29,29
+hermes_retail_us_2026.csv,category,Type of goods,29,29
+hermes_retail_us_2026.csv,item,Item name on the boutique website,29,29
+hermes_retail_us_2026.csv,price_usd,"Last posted price or boutique price, US dollars before sales tax",29,29
+hermes_retail_us_2026.csv,in_basket,Yes if the item is in the basket,5,29
+hermes_retail_us_2026.csv,url,Address of the page that shows the record,29,29
+hermes_retail_us_2026.csv,source_id,Source number in source_register.csv,29,29
+market_references.csv,key,Name of the figure or input,17,17
+market_references.csv,value,Value,17,17
+market_references.csv,unit,Unit,17,17
+market_references.csv,definition,What the figure measures,17,17
+market_references.csv,source_id,Source number in source_register.csv,17,17
+model_inputs.csv,key,Name of the figure or input,15,15
+model_inputs.csv,value,Value,14,15
+model_inputs.csv,unit,Unit,15,15
+model_inputs.csv,meaning,What the input means,15,15
+model_inputs.csv,basis,Why this value was chosen,15,15
+model_inputs.csv,source_id,Source number in source_register.csv,7,15
+other_goods_auction_sales.csv,id,Record number,21,21
+other_goods_auction_sales.csv,category,Type of goods,21,21
+other_goods_auction_sales.csv,house,Auction house,21,21
+other_goods_auction_sales.csv,sale_date,Date of the sale,21,21
+other_goods_auction_sales.csv,lot,Lot number; n/r = not reported,21,21
+other_goods_auction_sales.csv,description,Description used by the seller,21,21
+other_goods_auction_sales.csv,pieces,Number of pieces in the lot,21,21
+other_goods_auction_sales.csv,price_incl_premium_usd,"Price of the lot including buyer's premium, US dollars",21,21
+other_goods_auction_sales.csv,buyers_premium,"Buyer's premium in force, as a fraction of the hammer price",21,21
+other_goods_auction_sales.csv,list_price_2026_usd,2026 U.S. boutique price of the closest current item,18,21
+other_goods_auction_sales.csv,used,Used or Not used in the article,21,21
+other_goods_auction_sales.csv,note,Remark,20,21
+other_goods_auction_sales.csv,url,Address of the page that shows the record,21,21
+other_goods_auction_sales.csv,source_id,Source number in source_register.csv,21,21
+other_goods_dealer_sales.csv,id,Record number,52,52
+other_goods_dealer_sales.csv,category,Type of goods,52,52
+other_goods_dealer_sales.csv,item_no,Dealer item number,52,52
+other_goods_dealer_sales.csv,description,Description used by the seller,52,52
+other_goods_dealer_sales.csv,condition,Condition grade used by the dealer,52,52
+other_goods_dealer_sales.csv,production_year,Year in which the item was made; blank if not reported,22,52
+other_goods_dealer_sales.csv,price_usd,"Last posted price or boutique price, US dollars before sales tax",52,52
+other_goods_dealer_sales.csv,earlier_price_usd,Earlier posted price if the page shows a reduction,1,52
+other_goods_dealer_sales.csv,status,Sold or In stock at the time of capture,52,52
+other_goods_dealer_sales.csv,list_price_2026_usd,2026 U.S. boutique price of the closest current item,52,52
+other_goods_dealer_sales.csv,page_captured,"Time at which the page was captured (UTC), or date for pages read live",52,52
+other_goods_dealer_sales.csv,url,Address of the page that shows the record,52,52
+other_goods_dealer_sales.csv,source_id,Source number in source_register.csv,52,52
+shawls_christies_2022.csv,id,Record number,11,11
+shawls_christies_2022.csv,sale_date,Date of the sale,11,11
+shawls_christies_2022.csv,lot,Lot number; n/r = not reported,11,11
+shawls_christies_2022.csv,pieces,Number of pieces in the lot,11,11
+shawls_christies_2022.csv,price_incl_premium_eur,"Price of the lot including buyer's premium, euros",11,11
+shawls_christies_2022.csv,buyers_premium,"Buyer's premium in force, as a fraction of the hammer price",11,11
+shawls_christies_2022.csv,list_price_eur,"2022 boutique price in France, euros",11,11
+shawls_christies_2022.csv,capture,Whether the price was read from the lot page or the sale index,11,11
+shawls_christies_2022.csv,url,Address of the page that shows the record,11,11
+shawls_christies_2022.csv,source_id,Source number in source_register.csv,11,11
+source_register.csv,source_id,Source number in source_register.csv,29,29
+source_register.csv,publisher,Publisher,29,29
+source_register.csv,title,Title of the page or article,29,29
+source_register.csv,url,Address of the page that shows the record,29,29
+source_register.csv,accessed,Date of access,29,29
+source_register.csv,used_for,What the source supports,29,29
+source_register.csv,how_checked,How the source was checked,29,29

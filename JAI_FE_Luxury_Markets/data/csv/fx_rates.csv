@@ -1,0 +1,5 @@
+﻿currency,date,units_per_usd,usd_per_unit,note,source_id
+USD,,1.0,1.0,U.S. dollar; no conversion,
+EUR,2026-10-09,0.8934,1.1193194537721065,EUR per USD on the closing date of Sotheby's Paris sale PF2681,S27
+GBP,2026-10-01,0.7578,1.3196093956188968,GBP per USD on the closing date of Bonhams sale 32327,S27
+HKD,2026-10-06,7.8475,0.12742911755336095,HKD per USD on the closing date of Christie's Hong Kong sale 24051,S27
