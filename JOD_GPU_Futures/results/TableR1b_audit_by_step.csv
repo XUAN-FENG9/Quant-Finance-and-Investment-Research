@@ -1,0 +1,17 @@
+Stage,GPU,Provider_days,Providers,Price_changes,Median_price,Median_IQR_over_median,Median_P90_P10
+As recorded,A100,906,11,25,1.4,0.5896551724137931,2.4781468531468533
+As recorded,H100,1266,15,30,2.3,0.7959302325581395,3.6163204747774484
+As recorded,H200,716,9,8,3.87,0.2791364734299517,2.683188362327534
+As recorded,B200,299,5,4,6.5,0.21689761354888368,1.3631707112268032
+1. Other products and the second collection routine removed,A100,902,11,9,1.4,0.5896551724137931,2.4781468531468533
+1. Other products and the second collection routine removed,H100,1262,15,14,2.3,0.7959302325581395,3.6163204747774484
+1. Other products and the second collection routine removed,H200,716,9,8,3.87,0.2732487922705314,2.6627174565086977
+1. Other products and the second collection routine removed,B200,299,5,4,6.5,0.21689761354888368,1.3631707112268032
+2. Whole-server prices divided by the number of GPUs or left out,A100,902,11,9,1.365,0.46112115732368897,1.9274475524475523
+2. Whole-server prices divided by the number of GPUs or left out,H100,1262,15,13,2.3,0.48720930232558124,3.114419147694105
+2. Whole-server prices divided by the number of GPUs or left out,H200,716,9,7,3.79,0.14758269720101783,1.566741357234315
+2. Whole-server prices divided by the number of GPUs or left out,B200,297,4,4,6.5,0.21689761354888368,1.3631707112268032
+"3-4. One price per product and date, continuing products",A100,910,11,4,1.39,0.4435483870967743,1.9274475524475523
+"3-4. One price per product and date, continuing products",H100,1270,15,7,2.3,0.48720930232558124,3.114419147694105
+"3-4. One price per product and date, continuing products",H200,721,9,5,3.79,0.14758269720101783,1.566741357234315
+"3-4. One price per product and date, continuing products",B200,298,4,3,6.5,0.21689761354888368,1.3631707112268032

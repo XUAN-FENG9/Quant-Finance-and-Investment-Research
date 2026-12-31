@@ -1,0 +1,11 @@
+snapshot_date,provider_id,gpu,Provider_prices_changed
+2026-05-20,runpod,"B200, H100, H200",3
+2026-05-22,e2e,B200,1
+2026-06-02,massedcompute,"A100, H100, H200",3
+2026-06-05,gcore,"H100, H200",2
+2026-06-06,crusoe,A100,1
+2026-07-01,hyperstack,"H100, H200",2
+2026-07-01,thundercompute,"A100, H100",2
+2026-07-03,e2e,"B200, H100, H200",3
+2026-07-08,runpod,H100,0
+2026-07-21,denvr,"A100, H100",2

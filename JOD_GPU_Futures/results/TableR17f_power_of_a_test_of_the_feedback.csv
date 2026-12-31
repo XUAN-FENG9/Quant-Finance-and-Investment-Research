@@ -1,0 +1,5 @@
+Panel,Case,Predicted_rise_in_frequency_pct,Series_with_contract,Series_without_contract,Years_before_and_after_needed
+Providers of this paper,Fitted lag,35.15440039953,19,20,14.258791135894041
+Providers of this paper,Random dates,18.74225054187577,19,20,45.0809594596435
+Ten times as many providers,Fitted lag,35.15440039953,190,200,1.4258791135894042
+Ten times as many providers,Random dates,18.74225054187577,190,200,4.50809594596435

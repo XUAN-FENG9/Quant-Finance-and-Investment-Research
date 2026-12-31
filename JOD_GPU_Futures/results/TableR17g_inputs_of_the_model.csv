@@ -1,0 +1,23 @@
+Input,Value,Source
+Share of common news in the price news of a provider,0.8,Assumption (Revisions H and I); 50% and 95% in TableR16f
+"Volatility of the market rate per year, one provider",0.2842507358667202,K1: size and frequency of price changes
+"Volatility of the market rate per year, common part",0.2542415872209296,K1
+Days between price changes,168.3684210526316,Audited list prices
+Typical size of a price change,0.1930569696783904,Audited list prices
+Kurtosis of price changes,1.8630357409198457,Audited list prices
+"Mean lag, days",52.27939767721568,K1; 5th to 95th percentile over providers: 35 to 90
+Band of the fitted rule,0.2805908069962467,K2
+"Repricings on random dates per year, fitted rule",1.3383317232953036,K2
+Reversion of the market rate per year,1.02,L2: 15 public term rates
+"Half-life of a price shock, months",8.154672712469944,L2
+"Market rate H100, USD",2.67,"Silicon Data, 2026-05-29"
+"Long-run level H100, USD",1.9708492210290438,L2
+"One tick in percent of the price, H100",0.37453183520599254,CME Group
+"Market rate B200, USD",5.41,"Silicon Data, 2026-05-29"
+"Long-run level B200, USD",4.791871156937493,L2
+"One tick in percent of the price, B200",0.18484288354898337,CME Group
+Mean risk aversion of hedgers,4.0,Assumption; 2 and 8 in N4
+Share of a price review that is search cost,0.5,"Assumption; 0.2 and 0.9 in N4 (Zbaracki et al., 2004)"
+Participation at which half the news is revealed,0.05,Assumption; 0.02 and 0.2 in N4
+Elasticity of demand,1.0,Assumption
+Monthly adjustment of hedgers after a launch,0.25,Assumption

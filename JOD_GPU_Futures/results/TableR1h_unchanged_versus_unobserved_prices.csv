@@ -1,0 +1,5 @@
+GPU,Price_series,Never_changed,Changed_once,Changed_twice_or_more,Intervals_between_two_changes,Share_of_dates_collected_again,Share_of_offer_rows_flagged_available
+A100,11,7,4,0,0,0.9956043956043956,1.0
+H100,15,8,7,0,0,0.9968503937007874,1.0
+H200,9,4,5,0,0,0.9930651872399445,1.0
+B200,4,2,1,1,1,0.9966666666666667,1.0

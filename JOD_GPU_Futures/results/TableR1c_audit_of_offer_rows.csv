@@ -1,0 +1,5 @@
+GPU,Offer_rows,Rows_second_collector,Rows_other_product,Rows_with_whole_server_price,Rows_left_out_as_unverified,Provider_days_with_whole_server_price,Provider_days_left_out,Providers_concerned
+A100,2457,176,0,232,0,58,0,massedcompute
+H100,3072,154,0,552,0,87,0,massedcompute; thundercompute
+H200,1435,0,90,290,0,58,0,massedcompute
+B200,392,0,0,0,4,0,2,massedcompute

@@ -1,0 +1,6 @@
+GPU,Date,Months_ahead,Spot,Long_run_level,Quoted_forward,Curve,Error_pct,Source
+H100,2025-11-28,12,1.96,1.3566588267582065,1.58,1.574220601027286,-0.36578474510848835,https://www.silicondata.com/blog/gpu-rents-outrun-forward-curve-h100-b200
+B200,2026-09-07,3,5.69,5.099401018556891,5.68,5.557065912956167,-2.164332518377332,https://www.silicondata.com/blog/b200-rental-price-august-2026-update
+B200,2026-09-07,6,5.69,5.099401018556891,5.41,5.454053095764506,0.8142901250370649,https://www.silicondata.com/blog/b200-rental-price-august-2026-update
+B200,2026-09-07,12,5.69,5.099401018556891,5.03,5.31236802293665,5.613678388402588,https://www.silicondata.com/blog/b200-rental-price-august-2026-update
+H100,2026-11-29,12,3.08,2.685113116673394,2.6,2.8275073287416848,8.750281874680187,https://www.silicondata.com/blog/gpu-rents-outrun-forward-curve-h100-b200

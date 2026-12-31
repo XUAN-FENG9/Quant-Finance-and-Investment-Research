@@ -1,0 +1,6 @@
+ticker,series,date/period,value,unit,public_source_type,note
+SDB200RT,B200 Neocloud On-Demand,2026-09-25,5.87,USD/GPU-hour,Public product page snapshot,+2.4% 7D
+SDH100RT,H100 Neocloud On-Demand,2026-09-25,2.64,USD/GPU-hour,Public product page snapshot,+0.4% 7D
+SDB200RT,B200 monthly summary,2026-06,5.36,end-month USD/GPU-hour,Public market commentary,start 5.42; low 5.26; high 5.45
+SDB200RT,B200 monthly summary,2026-07,5.67,end-month USD/GPU-hour,Public market commentary,start 5.63; low 5.62; high 6.01
+SDB200RT,B200 monthly summary,2026-08,5.62,end-month USD/GPU-hour,Public market commentary,start 5.67; low 5.58; high 5.69
